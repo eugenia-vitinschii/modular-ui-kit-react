@@ -281,21 +281,21 @@ _________
 
 ### 🔵 MukCommentItem 🔵
 
- A structured comment item component designed for feeds, threads, and discussions. It features a three-tier avatar fallback system (custom React node -> image URL -> default SVG placeholder), optional author profile linking, metadata captions, and a dedicated slot for action buttons
-
+A comment display component featuring a three-tier avatar fallback (custom React node -> image URL -> default SVG placeholder), optional author profile link, metadata subtitle, comment body, and custom action slots. Also forwards all standard HTML `<div>` attributes (`className`, `style`, `id`, `data-*`, etc.).
 
 #### MukCommentItem Props
 
 | Prop | Type | Default | Required | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| `name` | `string` | — | **Yes** | Display name of the comment author. |
-| `created` | `string` | — | **Yes** | Formatted timestamp or relative date string (e.g., `"2 hours ago"`). |
+| `name` | `string` | — | Yes | Display name of the comment author (also used as `alt` text when `avatarSrc` is provided). |
+| `created` | `string` | — | Yes | Formatted timestamp or relative date string (e.g., `'2 hours ago'`). |
 | `text` | `string` | `undefined` | No | Main text content of the comment. |
-| `about` | `string` | `undefined` | No | Secondary author subtitle, role, or badge text displayed below the header. |
+| `about` | `string` | `undefined` | No | Optional secondary metadata or author role/subtitle displayed below the header. |
 | `avatarSrc` | `string` | `undefined` | No | URL for the author's avatar image. Used if `avatar` node is not provided. |
-| `avatar` | `React.ReactNode` | `undefined` | No | Custom avatar element (e.g., custom `<img />`, badge, or initials) taking priority over `avatarSrc`. |
-| `authorProfile` | `string` | `undefined` | No | URL link for the author's profile. Renders the author's name as an `<a>` tag instead of `<p>`. |
-| `actions` | `React.ReactNode` | `undefined` | No | Footer slot for interactive controls such as Reply, Like, or Delete buttons. |
+| `avatar` | `React.ReactNode` | `undefined` | No | Custom avatar element taking priority over `avatarSrc`. |
+| `authorProfile` | `string \| object` | `undefined` | No | Profile URL or route target; renders the author's name as an anchor (`<a>`) when provided. |
+| `actions` | `React.ReactNode` | `undefined` | No | Slot for custom action elements (e.g., reply, edit, or delete buttons) at the bottom of the comment. |
+| `...rest` | `HTMLAttributes<HTMLDivElement>` | — | No | Standard HTML `<div>` attributes (e.g., `className`, `style`, `id`) forwarded directly to the root container. |
 
 _________
 
