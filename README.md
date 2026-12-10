@@ -10,7 +10,7 @@ _________
 ```import 'modular-ui-kit-react/modular-ui-kit-react.css'```
 
 
-### ⭐️ MukText ⭐️
+### 🔵 MukText 🔵
 A flexible typography component designed to render consistent text elements (p, h1–h6, span, a, etc.) with standardized styling and semantic control via the as polymorphic prop.
 
 #### Props
@@ -42,7 +42,7 @@ import { MukText } from 'modular-ui-kit-react';
 
 _________
 
-### ⭐️ MukButton ⭐️
+### 🔵 MukButton 🔵
 A customizable button component that supports various visual variants, sizes, and states (including dynamic loading indicators and disability). It extends standard HTML button attributes and seamlessly handles async states.
 
 #### MukButton Props
@@ -59,7 +59,7 @@ A customizable button component that supports various visual variants, sizes, an
 
 _______
 
-### ⭐️ MukIconButton ⭐️
+### 🔵 MukIconButton 🔵
 An extension of the standard button component optimized for icon-first or icon-with-text layouts. It supports standard button variants, states, and sizes, with a dedicated slot for icons (children) and an optional text slot (text), automatically applying the has-text state class when label content is present.
 
 
@@ -78,7 +78,7 @@ An extension of the standard button component optimized for icon-first or icon-w
 
 _________
 
-### ⭐️ MukInput ⭐️
+### 🔵 MukInput 🔵
 A flexible and accessible text input component that supports floating labels, error/hint messages, and an optional built-in password visibility toggle. It extends native input attributes and seamlessly handles custom change events and validation states.
 
 #### MukInput Props
@@ -99,7 +99,7 @@ A flexible and accessible text input component that supports floating labels, er
 
 _________
 
-### ⭐️ MukCheckbox ⭐️
+### 🔵 MukCheckbox 🔵
 
 An accessible and customizable checkbox component with a custom visual box, flexible label positioning, and support for error and hint validation states. It handles boolean states (checked/unchecked) seamlessly while maintaining native HTML input accessibility (aria-invalid, aria-describedby).
 
@@ -117,7 +117,7 @@ An accessible and customizable checkbox component with a custom visual box, flex
 | `disabled` | `boolean` | `false` | Disables user interaction and applies disabled visual styles. |
 _________
 
-### ⭐️ MukRadio ⭐️
+### 🔵 MukRadio 🔵
 
 An accessible and customizable radio button component designed to work seamlessly within group selections. It supports custom selection states, side labels, and built-in error/hint validation messages, while fully respecting native HTML radio accessibility standards (aria-invalid, aria-describedby).
 
@@ -138,7 +138,7 @@ An accessible and customizable radio button component designed to work seamlessl
 
 _________
 
-### ⭐️ MukSelect ⭐️
+### 🔵 MukSelect 🔵
 
 An accessible dropdown select component built over the native HTML `<select>` element. It accepts a list of options, supports custom placeholders, labels, built-in validation states (errors and hints), and maintains full accessibility standards (aria-invalid, aria-describedby).
 
@@ -158,7 +158,7 @@ An accessible dropdown select component built over the native HTML `<select>` el
 
 _________
 
-### ⭐️ MukTextarea ⭐️
+### 🔵 MukTextarea 🔵
 
 A flexible and accessible multi-line text input component built over the native HTML `<textarea>`. It supports custom rows, auto-generated unique IDs, top labels, and built-in error/hint validation states while maintaining strict accessibility standards (`aria-invalid`, `aria-describedby`).
 
@@ -178,7 +178,7 @@ A flexible and accessible multi-line text input component built over the native 
 
 _________
 
-### ⭐️ MukEmptyState ⭐️
+### 🔵 MukEmptyState 🔵
 
 A dedicated feedback component designed to display empty data states, missing content, or search results that yielded no matches. It supports customizable titles, descriptions, sizing constraints, visual variants, and a custom action slot for user recovery actions (such as buttons or links).
 
@@ -197,7 +197,7 @@ A dedicated feedback component designed to display empty data states, missing co
 
 _________
 
-### ⭐️ MukErrorState ⭐️
+### 🔵 MukErrorState 🔵
 
 A dedicated feedback component designed to handle error states, failed data fetching, or system crashes gracefully. It supports customizable titles, descriptions, sizing constraints, and a custom action slot for recovery operations (such as a "Retry" or "Reload" button).
 
@@ -213,7 +213,7 @@ A dedicated feedback component designed to handle error states, failed data fetc
 
 _________
 
-### ⭐️ MukSkeleton ⭐️
+### 🔵 MukSkeleton 🔵
 
 A lightweight loading placeholder component designed to mimic the layout of actual content while data is being fetched. It supports different preset shapes (`text`, `circle`, `rectangular`), custom sizing constraints, and an optional animation shimmer effect.
 
@@ -228,7 +228,7 @@ A lightweight loading placeholder component designed to mimic the layout of actu
 
 _________
 
-### ⭐️ MukBadge ⭐️
+### 🔵 MukBadge 🔵
 A compact status and indicator component used to highlight metadata, counts, or categorical states. It supports multiple visual variants, predefined sizing options, custom icon slots for SVGs or React elements, and automatic text styling via `MukText`.
 
 #### MukBadge Props
@@ -242,7 +242,7 @@ A compact status and indicator component used to highlight metadata, counts, or 
 
 _________
 
-### ⭐️ MukToast ⭐️
+### 🔵 MukToast 🔵
 
 A lightweight, decoupled notification system built using the **Observer (Subscription) Pattern**. It allows you to trigger toast notifications imperatively from anywhere in your application (components, handlers, or utility functions) without needing global state providers.
 
@@ -261,7 +261,7 @@ Place the `<MukToastContainer />` once inside your top-level component (e.g., `A
 
 _________
 
-### ⭐️ MukModal ⭐️
+### 🔵 MukModal 🔵
 
 A portal-based modal dialog component rendered directly into `document.body` via React's `createPortal`. It supports backdrop click dismissal, `Escape` key closing, automatic body scroll locking, and customizable slots via `ReactNode` props.
 
@@ -279,7 +279,7 @@ A portal-based modal dialog component rendered directly into `document.body` via
 
 _________
 
-### ⭐️ MukCommentItem ⭐️
+### 🔵 MukCommentItem 🔵
 
  A structured comment item component designed for feeds, threads, and discussions. It features a three-tier avatar fallback system (custom React node -> image URL -> default SVG placeholder), optional author profile linking, metadata captions, and a dedicated slot for action buttons
 
@@ -299,25 +299,31 @@ _________
 
 _________
 
-### ⭐️ MukCommentForm ⭐️
+### 🔵 MukCommentForm 🔵
 
-A controlled comment submission form component with built-in validation, keyboard shortcut support (`Ctrl + Enter` / `Cmd + Enter`), loading and disabled states, and a three-tier avatar fallback system (custom React node -> image URL -> default SVG placeholder).
+A controlled comment submission form component with built-in validation, keyboard shortcut support (`Ctrl + Enter` / `Cmd + Enter`), loading and disabled states, accessibility attributes (`aria-label`, `aria-busy`), and a three-tier avatar fallback system (custom React node -> image URL -> default SVG placeholder). Also forwards all standard HTML `<form>` attributes (`className`, `style`, `id`, `data-*`, etc.).
 
 #### MukCommentForm Props
 
 | Prop | Type | Default | Required | Description |
 | :--- | :--- | :--- | :--- | :--- |
 | `avatarSrc` | `string` | `undefined` | No | URL for the current user's avatar image. Used if `avatar` node is not provided. |
+| `avatarAlt` | `string` | `'User avatar'` | No | Alternative text for the avatar image rendered via `avatarSrc`. |
 | `avatar` | `React.ReactNode` | `undefined` | No | Custom avatar element (e.g., custom `<img />`, badge, or initials) taking priority over `avatarSrc`. |
 | `placeholder` | `string` | `'Type ...'` | No | Placeholder text displayed inside the comment textarea. |
+| `ariaLabel` | `string` | `'Write a comment'` | No | Accessible label (`aria-label`) for the comment textarea field. |
+| `submitLabel` | `string` | `'Send comment'` | No | Accessible label (`aria-label`) for the icon-only submit button. |
 | `disabled` | `boolean` | `false` | No | Disables the textarea and submit button. |
-| `loading` | `boolean` | `false` | No | Shows a loading spinner on the submit button and disables form interaction during submission. |
+| `loading` | `boolean` | `false` | No | Shows a loading spinner on the submit button, sets `aria-busy="true"` on the form, and disables interaction during submission. |
 | `resetOnSubmit` | `boolean` | `true` | No | Automatically clears the textarea input after a successful submission. |
 | `onSubmit` | `(payload: { content: string }) => void` | `undefined` | No | Callback triggered upon valid form submission via button click or `Ctrl/Cmd + Enter`, receiving the trimmed comment text. |
+| `...rest` | `Omit<FormHTMLAttributes<HTMLFormElement>, 'onSubmit'>` | — | No | Standard HTML form attributes (e.g., `className`, `style`, `id`) forwarded directly to the root `<form>` element. |
 
 _________
 
-### ⭐️ MukMetricCard ⭐️
+_________
+
+### 🔵 MukMetricCard 🔵
 
 A dashboard KPI card component designed to display key metrics with automatic trend calculation, directional indicator badges, invert logic for negative-is-good metrics (such as bounce or error rates), custom icon support, and built-in skeleton loading states.
 
@@ -335,7 +341,7 @@ A dashboard KPI card component designed to display key metrics with automatic tr
 
 _________
 
-### ⭐️ MukPagination ⭐️
+### 🔵 MukPagination 🔵
 
 A responsive pagination component that automatically calculates page ranges with ellipsis truncation for large page counts, provides previous/next navigation controls, and adapts cleanly between desktop page buttons and a compact mobile page indicator.
 
@@ -348,7 +354,7 @@ A responsive pagination component that automatically calculates page ranges with
 | `onChange` | `(page: number) => void` | `undefined` | No | Callback fired when the user selects a new page or clicks the previous/next buttons. |
 _________
 
-### ⭐️ MukBreadcrumbs ⭐️
+### 🔵 MukBreadcrumbs 🔵
 
 A navigation breadcrumb trail component that renders the current page hierarchy with router links, a back-navigation icon button, and automatic hiding on the root path (`/`).
 
@@ -360,7 +366,7 @@ A navigation breadcrumb trail component that renders the current page hierarchy 
 
 _________
 
-### ⭐️ MukChart ⭐️
+### 🔵 MukChart 🔵
 
 A responsive data visualization wrapper built on Chart.js that supports multiple chart types and automatically handles loading skeletons and empty data states.
 
