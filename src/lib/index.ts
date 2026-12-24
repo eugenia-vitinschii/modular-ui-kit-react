@@ -1,3 +1,5 @@
+'use client';
+
 // @ts-ignore
 import 'modular-ui-kit-styles'
 
